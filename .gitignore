@@ -1,0 +1,12 @@
+.env
+.venv/
+*.pfx
+*.p12
+log/
+Log/
+__pycache__/
+*.pyc
+.pytest_cache/
+YuantaSparkAPI_win-x64_Python/
+*.zip
+備用/

@@ -1,0 +1,17 @@
+建立KGI凱基期貨的API使用skill
+相關資料如下
+https://pypi.org/project/kgisuperpy/
+https://superpy.kgieworld.com.tw/kgipythonapi/guide/tw/member
+D:\Project\61229KGI\QuoteComExample_20230628
+D:\Project\61229KGI\TradeComExample_20230628
+設定.env  下單憑證及密碼
+
+----------------------------------------------------
+我想建立「 凱基期貨API」的測試沙盒與可攜式唯讀 Skill。
+請參考我先前做富邦 API 的設計、安全規則與 查價Skill 架構：
+- 參考對話 ID：a6454917-1bc8-4e42-bff6-ff6b3d1c11e4
+- 設計規格範本：d:\Project\61228Fuban\docs\superpowers\specs\2026-12-28-fubon-neo-suite-skill-design.md
+- 可攜式 Skill 範本：d:\Project\61228Fuban\.agents\skills\fubon-neo-suite\
+- 禁止真實下單全域規則：d:\Project\61228Fuban\.agents\rules\no-real-orders.md
+
+請比照同樣架構（獨立 .venv、.env.example、setup.ps1/sh、自包含 _client.py、Markdown/--json 輸出、完整 references/*.md 與單元測試、以及嚴格唯讀禁止任何真實下單與條件單執行），規劃凱基期貨 API 專案。
